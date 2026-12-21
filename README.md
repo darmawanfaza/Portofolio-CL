@@ -13,3 +13,8 @@
 
 ## Publikasi
 GitHub Pages: Settings > Pages > branch `main`. Atau hubungkan repository ke Netlify.
+
+## Foto
+- Foto profil: `img/foto.jpg`
+- Foto proyek: folder `img/proyek/<slug>/`. Sampul kartu: isi `img: "sampul.webp"`; galeri: tambah `["01-nama.webp","keterangan"]` di `gallery` pada `js/data.js`.
+- Proyek baru: salin `proyek/template-proyek.html` (ganti `data-slug` dan nama file), lalu tambahkan blok proyek di `js/data.js` dengan `slug` yang sama.
